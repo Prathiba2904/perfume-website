@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Perfume Store</div>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+    <div class="menu-icons">
+        <button id="wishlistBtn">❤️ Wishlist</button>
+        <button id="cartBtn">🛒 Cart</button>
+        <button id="modeToggle">🌙</button>
+    </div>
+</header>
+
+<!-- Dropdowns for Cart and Wishlist -->
+<div id="wishlistMenu" class="dropdown">
+    <h3>Wishlist</h3>
+    <ul id="wishlistList"></ul>
+</div>
+<div id="cartMenu" class="dropdown">
+    <h3>Cart</h3>
+    <ul id="cartList"></ul>
+</div>
+
+<!-- Banner -->
+<section class="banner">
+    <img src="images/banner.jpg" alt="Perfume Banner">
+    <button class="shop-btn" onclick="window.location.href='#products'">Shop Now</button>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+    <div>
+        <h2>About Us</h2>
+        <p>
+            At Perfume Store, we believe that every fragrance tells a story. Our journey began with a passion for creating 
+            unique, high-quality perfumes that capture emotions, memories, and personal style. Each scent is crafted with 
+            love and expertise, combining the finest natural ingredients with innovative techniques to deliver a luxurious 
+            olfactory experience.
+        </p>
+        <p>
+            We offer a curated collection of perfumes for every mood and occasion, from fresh and uplifting daytime scents 
+            to deep and mysterious evening aromas. Our commitment is to inspire confidence and elegance, allowing every 
+            individual to express their personality through fragrance.
+        </p>
+        <p>
+            Whether you're discovering your signature scent or exploring new aromatic adventures, our team is here to guide 
+            you with knowledge and passion. Experience the art of perfume-making and make every moment unforgettable.
+        </p>
+    </div>
+    <img src="images/about.jpg" alt="Perfume Bottle">
+</section>
+
+<!-- Products -->
+<section id="products" class="products">
+    <h2>Popular Products</h2>
+    <div class="product-grid">
+        <div class="product" data-name="Rose Bliss">
+            <img src="images/product1.jpg" alt="">
+            <h3>Rose Bliss</h3>
+            <p>₹1200</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+        <div class="product" data-name="Ocean Breeze">
+            <img src="images/product2.jpg" alt="">
+            <h3>Ocean Breeze</h3>
+            <p>₹1500</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+        <div class="product" data-name="Lavender Mist">
+            <img src="images/product3.jpg" alt="">
+            <h3>Lavender Mist</h3>
+            <p>₹1400</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+        <div class="product" data-name="Vanilla Dreams">
+            <img src="images/product4.jpg" alt="">
+            <h3>Vanilla Dreams</h3>
+            <p>₹1300</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+        <div class="product" data-name="Citrus Fresh">
+            <img src="images/product5.jpg" alt="">
+            <h3>Citrus Fresh</h3>
+            <p>₹1100</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+        <div class="product" data-name="Amber Spice">
+            <img src="images/product6.jpg" alt="">
+            <h3>Amber Spice</h3>
+            <p>₹1600</p>
+            <button class="cart-btn">Add to Cart</button>
+            <span class="wishlist">♡</span>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@perfumestore.com | Phone: +91 98765 43210</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section contact-info">
+            <h3>Contact Us</h3>
+            <p>Email: info@perfumestore.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: 123 Fragrance Lane, Mumbai, India</p>
+        </div>
+        <div class="footer-section quick-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section social-media">
+            <h3>Follow Us</h3>
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">LinkedIn</a>
+        </div>
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+            <p>Subscribe to get latest updates and offers:</p>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email">
+            <button id="subscribeBtn">Subscribe</button>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Perfume Store. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

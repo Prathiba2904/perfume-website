@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Perfume Store</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#products">Products</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="index.html#contact">Contact Us</a>
+    </nav>
+    <div class="menu-icons">
+        <button id="wishlistBtn">❤️ Wishlist</button>
+        <button id="cartBtn">🛒 Cart</button>
+        <button id="modeToggle">🌙</button>
+    </div>
+</header>
+
+<!-- Dropdowns for Cart and Wishlist -->
+<div id="wishlistMenu" class="dropdown">
+    <h3>Wishlist</h3>
+    <ul id="wishlistList"></ul>
+</div>
+<div id="cartMenu" class="dropdown">
+    <h3>Cart</h3>
+    <ul id="cartList"></ul>
+</div>
+
+<section class="blog">
+    <h2>The Art of Fragrance</h2>
+    <video controls width="100%" autoplay loop muted>
+        <source src="images/blog.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <p>
+        Perfume is not just a fragrance, it’s a memory bottled up. The right scent can uplift your mood, evoke emotions, 
+        and leave a lasting impression. In this blog, we share tips on choosing perfumes for different occasions, 
+        understanding scent notes, and caring for your fragrances.
+    </p>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section contact-info">
+            <h3>Contact Us</h3>
+            <p>Email: info@perfumestore.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: 123 Fragrance Lane, Mumbai, India</p>
+        </div>
+        <div class="footer-section quick-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section social-media">
+            <h3>Follow Us</h3>
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">LinkedIn</a>
+        </div>
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+            <p>Subscribe to get latest updates and offers:</p>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email">
+            <button id="subscribeBtn">Subscribe</button>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Perfume Store. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
